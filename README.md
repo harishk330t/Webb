@@ -71,3 +71,5 @@ A database-driven web portal built with **Core PHP 8+ (PDO)**, **MySQL 8 / Maria
 9. `09_status_tabs.png` — Application Status tabs (`Admission | Payments | Leaves`)
 10. `10_admin_panel.png` — Admin Admissions & Leaves approval workflow
 11. `11_mobile_360px.png` — Mobile responsive drawer, bottom bar & stacked table cards (`360px`)
+=======
+# Webb
