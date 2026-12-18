@@ -1,0 +1,270 @@
+/* ==========================================================================
+   Design Tokens — Integrated College Management & Student Services Portal
+   ========================================================================== */
+
+:root {
+  /* Core Brand & Surface Colors */
+  --navy-900: #0B1F3A;
+  --navy-800: #122B4D;
+  --royal-600: #1D4ED8;
+  --royal-700: #1E40AF;
+  --teal-500: #0D9488;
+  --teal-600: #0F766E;
+
+  --bg: #F4F6FA;
+  --surface: #FFFFFF;
+  --surface-subtle: #F8FAFC;
+  --border: #E2E8F0;
+  --border-strong: #CBD5E1;
+  --text: #1E293B;
+  --muted: #64748B;
+
+  /* Semantic Status Colors (Paired with icons & text labels) */
+  --success: #16A34A;
+  --success-bg: #DCFCE7;
+  --success-border: #BBF7D0;
+
+  --warning: #D97706;
+  --warning-bg: #FEF3C7;
+  --warning-border: #FDE68A;
+
+  --danger: #DC2626;
+  --danger-bg: #FEE2E2;
+  --danger-border: #FECACA;
+
+  --info: #0284C7;
+  --info-bg: #E0F2FE;
+  --info-border: #BAE6FD;
+
+  --neutral-bg: #F1F5F9;
+  --neutral-text: #475569;
+
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, system-ui, sans-serif;
+  --text-xs: 0.75rem;   /* 12px */
+  --text-sm: 0.875rem;  /* 14px */
+  --text-base: 1rem;    /* 16px */
+  --text-lg: 1.25rem;   /* 20px */
+  --text-xl: 1.5rem;    /* 24px */
+  --text-2xl: 2rem;     /* 32px */
+  --lh-body: 1.5;
+  --lh-heading: 1.25;
+
+  /* Spacing (4px base grid) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+
+  /* Radii & Shadows */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --shadow-card: 0 1px 3px rgba(11, 31, 58, 0.06), 0 1px 2px rgba(11, 31, 58, 0.04);
+  --shadow-elevated: 0 12px 28px rgba(11, 31, 58, 0.14), 0 4px 10px rgba(11, 31, 58, 0.08);
+
+  /* Layout Dimensions */
+  --sidebar-width: 260px;
+  --sidebar-rail-width: 76px;
+  --topbar-height: 64px;
+  --bottom-bar-height: 64px;
+
+  /* Motion */
+  --transition-fast: 160ms ease;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0F172A;
+  --surface: #1E293B;
+  --surface-subtle: #162032;
+  --border: #334155;
+  --border-strong: #475569;
+  --text: #F1F5F9;
+  --muted: #94A3B8;
+  --navy-900: #F8FAFC;
+  --neutral-bg: #334155;
+  --neutral-text: #E2E8F0;
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.35);
+  --shadow-elevated: 0 12px 28px rgba(0, 0, 0, 0.45);
+}
+
+[data-theme="dark"] .portal-sidebar {
+  background-color: #071324;
+  border-right: 1px solid #1E293B;
+}
+
+[data-theme="dark"] .portal-table tbody tr:hover,
+[data-theme="dark"] .bg-light,
+[data-theme="dark"] .bg-secondary-subtle {
+  background-color: #162032 !important;
+  color: var(--text) !important;
+}
+
+[data-theme="dark"] .bg-white {
+  background-color: var(--surface) !important;
+  color: var(--text) !important;
+}
+
+[data-theme="dark"] .border,
+[data-theme="dark"] .border-top,
+[data-theme="dark"] .border-bottom {
+  border-color: var(--border) !important;
+}
+
+[data-theme="dark"] .text-dark {
+  color: #F1F5F9 !important;
+}
+
+[data-theme="dark"] .text-muted,
+[data-theme="dark"] .text-secondary {
+  color: var(--muted) !important;
+}
+
+[data-theme="dark"] .form-control-portal,
+[data-theme="dark"] .form-select-portal {
+  background-color: #0F172A;
+  color: #F1F5F9;
+  border-color: #475569;
+  caret-color: #60A5FA;
+}
+
+[data-theme="dark"] .form-control-portal::placeholder {
+  color: #94A3B8;
+  opacity: 1;
+}
+
+[data-theme="dark"] .form-control-portal:focus,
+[data-theme="dark"] .form-select-portal:focus {
+  background-color: #0B1324;
+  border-color: #3B82F6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25);
+}
+
+[data-theme="dark"] .form-control-portal[readonly],
+[data-theme="dark"] .form-control-portal:disabled,
+[data-theme="dark"] .form-control-locked {
+  background-color: #162032;
+  color: #94A3B8;
+  border-color: #334155;
+}
+
+[data-theme="dark"] .form-control-portal:-webkit-autofill,
+[data-theme="dark"] .form-control-portal:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px #0F172A inset !important;
+  -webkit-text-fill-color: #F1F5F9 !important;
+  caret-color: #F1F5F9;
+}
+
+[data-theme="dark"] .stepper-item {
+  background: #162032;
+  border-color: var(--border);
+}
+
+[data-theme="dark"] .stepper-item.active {
+  background: rgba(29, 78, 216, 0.22);
+  border-color: #3B82F6;
+  color: #F8FAFC;
+}
+
+[data-theme="dark"] .stepper-item.done {
+  background: rgba(22, 163, 74, 0.18);
+  border-color: rgba(34, 197, 94, 0.45);
+  color: #86EFAC;
+}
+
+[data-theme="dark"] .stepper-item.rejected {
+  background: rgba(220, 38, 38, 0.18);
+  border-color: rgba(248, 113, 113, 0.45);
+  color: #FCA5A5;
+}
+
+[data-theme="dark"] .method-card {
+  background: #0F172A;
+  border-color: #334155;
+  color: #F1F5F9;
+}
+
+[data-theme="dark"] .method-card.selected {
+  background: rgba(29, 78, 216, 0.24);
+  border-color: #3B82F6;
+  color: #F8FAFC;
+}
+
+[data-theme="dark"] .method-card.selected .text-muted {
+  color: #CBD5E1 !important;
+}
+
+[data-theme="dark"] .chip-btn {
+  background: #0F172A;
+  border-color: #475569;
+  color: #E2E8F0;
+}
+
+[data-theme="dark"] .chip-btn:hover,
+[data-theme="dark"] .chip-btn.active {
+  background: rgba(29, 78, 216, 0.24);
+  border-color: #3B82F6;
+  color: #93C5FD;
+}
+
+[data-theme="dark"] .btn-portal-secondary {
+  background-color: #334155;
+  color: #F8FAFC;
+}
+
+[data-theme="dark"] .btn-portal-secondary:hover {
+  background-color: #475569;
+  color: #FFFFFF;
+}
+
+[data-theme="dark"] .stat-icon-navy {
+  background: #334155;
+  color: #E2E8F0;
+}
+
+[data-theme="dark"] .stat-icon-royal {
+  background: rgba(59, 130, 246, 0.2);
+  color: #93C5FD;
+}
+
+[data-theme="dark"] .stat-icon-teal {
+  background: rgba(20, 184, 166, 0.2);
+  color: #5EEAD4;
+}
+
+[data-theme="dark"] .badge-success { background: rgba(22, 163, 74, 0.22); border-color: rgba(34, 197, 94, 0.45); color: #86EFAC; }
+[data-theme="dark"] .badge-warning { background: rgba(217, 119, 6, 0.22); border-color: rgba(251, 191, 36, 0.45); color: #FDE68A; }
+[data-theme="dark"] .badge-danger  { background: rgba(220, 38, 38, 0.22); border-color: rgba(248, 113, 113, 0.45); color: #FCA5A5; }
+[data-theme="dark"] .badge-info    { background: rgba(2, 132, 199, 0.22); border-color: rgba(56, 189, 248, 0.45); color: #7DD3FC; }
+
+[data-theme="dark"] .alert-success { background-color: rgba(22, 163, 74, 0.16); border-color: rgba(34, 197, 94, 0.4) !important; color: #BBF7D0; }
+[data-theme="dark"] .alert-info    { background-color: rgba(2, 132, 199, 0.16); border-color: rgba(56, 189, 248, 0.4) !important; color: #BAE6FD; }
+[data-theme="dark"] .alert-warning { background-color: rgba(217, 119, 6, 0.16); border-color: rgba(251, 191, 36, 0.4) !important; color: #FDE68A; }
+[data-theme="dark"] .alert-danger  { background-color: rgba(220, 38, 38, 0.16); border-color: rgba(248, 113, 113, 0.4) !important; color: #FECACA; }
+
+[data-theme="dark"] .skeleton-box {
+  background: linear-gradient(90deg, #1E293B 25%, #334155 50%, #1E293B 75%);
+  background-size: 200% 100%;
+}
+
+[data-theme="dark"] .btn-close {
+  filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+[data-theme="dark"] .modal-content {
+  background-color: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

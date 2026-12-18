@@ -1,0 +1,29 @@
+# Always prefer index.php over root index.html on Apache/cPanel/InfinityFree
+DirectoryIndex index.php index.html
+
+# Disable directory listing everywhere
+Options -Indexes
+
+# Protect sensitive files
+<FilesMatch "^(\.env|\.env\.example|\.gitignore|composer\.json|composer\.lock|package\.json|Dockerfile|docker-compose\.yml)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+# Block direct HTTP access to internal PHP/SQL/log directories
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(config|includes|layout|database|logs|receipts|uploads|vendor-lib|tests)/ - [F,L]
+</IfModule>
+
+# Security Headers
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-XSS-Protection "1; mode=block"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>

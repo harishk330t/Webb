@@ -1,0 +1,22 @@
+# Environment & local secrets
+.env
+.env.local
+.env.*.local
+
+# Logs & runtime uploads/receipts
+logs/*.log
+!logs/.gitkeep
+receipts/*.pdf
+!receipts/.gitkeep
+uploads/*
+!uploads/.gitkeep
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node / Build artifacts
+node_modules/
+dist/

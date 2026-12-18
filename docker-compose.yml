@@ -1,0 +1,38 @@
+services:
+  web:
+    build: .
+    container_name: college_portal_web
+    ports:
+      - "8080:80"
+    environment:
+      APP_ENV: production
+      APP_URL: http://localhost:8080
+      DB_HOST: db
+      DB_PORT: 3306
+      DB_NAME: college_portal
+      DB_USER: portal_user
+      DB_PASS: portal_strong_pass
+      SESSION_LIFETIME: 1800
+    depends_on:
+      db:
+        condition: service_healthy
+
+  db:
+    image: mysql:8.0
+    container_name: college_portal_db
+    environment:
+      MYSQL_ROOT_PASSWORD: root_strong_password
+      MYSQL_DATABASE: college_portal
+      MYSQL_USER: portal_user
+      MYSQL_PASSWORD: portal_strong_pass
+    volumes:
+      - ./database/database.sql:/docker-entrypoint-initdb.d/01_database.sql:ro
+      - mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "root", "-proot_strong_password"]
+      interval: 5s
+      timeout: 5s
+      retries: 15
+
+volumes:
+  mysql_data:

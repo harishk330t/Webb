@@ -1,0 +1,6 @@
+{
+  "name": "Integrated College Management & Student Services Portal",
+  "description": "Database-driven College Management and Student Services Portal built with Core PHP 8+, PDO, MySQL 8, Bootstrap 5, jQuery, and AJAX for XAMPP and shared hosting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
